@@ -5,8 +5,8 @@
 * 错误代码
 * 代码示例
 # ETH、ETC行情、交易API
-# REST API
-*REST API简介
+## REST API
+* REST API简介
 * 签名认证
 * 请求说明
 * API Reference
